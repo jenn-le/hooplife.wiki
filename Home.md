@@ -1,4 +1,4 @@
-# Welcome to the Endlist wiki!
+# Welcome to the Endlist Wiki!
 
 Endlist is a web application that allows uses to create playlists to be watched and modified as a group.
 
