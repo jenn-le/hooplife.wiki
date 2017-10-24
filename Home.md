@@ -1,7 +1,4 @@
-# Welcome to the Endlist Wiki!
-
-Endlist is a web application that allows uses to create playlists to be watched and modified as a group.
-
+# Welcome to the Hooplife Wiki!
 ## Team
 
 Our team consists of frontend and backend sub teams.
