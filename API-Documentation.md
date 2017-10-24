@@ -1,9 +1,8 @@
 # Route Definitions
 
-## POST
+## Accounts
 
-## GET
+### GET /player/{id}
+Some explanation of this route
 
-## PUT
-
-## DELETE
+**returns** { name: string, id: type, etc... }
